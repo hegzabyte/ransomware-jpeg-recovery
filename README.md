@@ -2,6 +2,8 @@
 
 Recover JPEG photos and AVI videos that were encrypted by ransomware, without the decryption key and without paying the ransom.
 
+**Türkçe kullanım kılavuzu:** [KULLANIM.md](KULLANIM.md)
+
 Some ransomware families encrypt only the first ~100 KB of each file to finish faster. One example is **Paymen45**, which appends a random extension such as `.g8R4rqWIp9` and leaves a `readme.txt` ransom note in every folder. In a typical camera photo more than 95% of the image data survives. This tool rebuilds the destroyed JPEG header from that surviving data and writes a new, viewable file.
 
 The encryption is not broken. The encrypted region (the top strip of each image and the EXIF metadata) is lost and gets cropped.
@@ -68,6 +70,8 @@ The tool only reads the encrypted files and writes new copies. Run it on a clean
 Fidye virüsünün (ransomware) şifrelediği JPEG fotoğrafları ve AVI videoları, fidye ödemeden ve şifre anahtarı olmadan kurtaran araç. Paymen45 gibi bazı virüsler dosyaların yalnızca ilk ~100 KB'ını şifreler. Bu durumda fotoğrafın büyük kısmı sağlam kalır ve bu araç fotoğrafı yeniden açılabilir hale getirir.
 
 Kullanmak için Python'u kurun, şifreli klasörü `recover.bat` dosyasının üzerine sürükleyin. Kurtarılan dosyalar `<klasör>_recovered` klasörüne yazılır. 100 KB'tan küçük dosyalar kurtarılamaz. Fotoğrafın en üst şeridi ile tarih ve makine bilgisi (EXIF) kaybolur.
+
+Kurulum, kullanım ve sorun giderme adımları için **[Türkçe kullanım kılavuzuna](KULLANIM.md)** bakın.
 
 ## License
 
